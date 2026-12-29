@@ -1,9 +1,9 @@
 # Credit Risk Analysis: SQL Data Cleaning and Power BI Dashboard for UK Retail Lending
 
 **Oluwamayowa Adekile, Data Analyst** · MySQL · Power BI · DAX
-[LinkedIn](https://www.linkedin.com/in/oluwamayowaadekile) · [Download the Power BI file](https://1drv.ms/u/c/cd502a5a4f3c6ad6/IQCAfkiWPQygQrPhNhm1mqD_AfnoBIiOJCfnUx589Vr-QBM?e=ygYjeg)
+[LinkedIn](https://www.linkedin.com/in/oluwamayowaadekile) · [credit%20risk.pbix](https://1drv.ms/u/c/cd502a5a4f3c6ad6/IQCAfkiWPQygQrPhNhm1mqD_AfnoBIiOJCfnUx589Vr-QBM?e=ygYjeg)
 
-![Portfolio overview](images/portfolio_overview.png)
+![Portfolio overview](imagesportfolio_overview.png)
 
 ## Executive summary
 
@@ -63,13 +63,13 @@ ROW_NUMBER() OVER (PARTITION BY TRIM(Loan_ID) ORDER BY Customer_ID) AS rn
 
 Loan volume, value, outstanding balance, status, risk grade and region.
 
-![Portfolio overview](images/portfolio_overview.png)
+![Portfolio overview](imagesportfolio_overview.png)
 
 ### Page 2: Credit risk analysis
 
 Default rates by grade, employment and age, exposure by purpose, and recoveries.
 
-![Credit risk analysis](images/credit_risk_analysis.png)
+![Credit risk analysis](imagescredit_risk_analysis.png)
 
 ## Key findings
 
@@ -112,6 +112,6 @@ Default rates by grade, employment and age, exposure by purpose, and recoveries.
 
 ## Project files
 
-- [SQL cleaning script](sql/credit_risk_cleaning.sql)
-- [Power BI file](powerbi/credit_risk.pbix)
+- [SQL cleaning script](credit%20risk.sql)
+- [Power BI file](credit%20risk.pbix)
 
